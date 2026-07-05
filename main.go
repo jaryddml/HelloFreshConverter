@@ -7,9 +7,9 @@ import (
 
 
 func main(){
+	fmt.Println("Hello. Welcome To hello fresh recipe converter")
 	for 1 > 0{
-		fmt.Println("Hello. Welcome To hello fresh recipe converter")
 		firstUserInput()
-
 	}
 }
+	var chosenRecipeList Recipes

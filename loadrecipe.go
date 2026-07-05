@@ -8,8 +8,8 @@ import (
 )
 
 
-func loadRecipe(){
-	recipeJson, err := os.Open("recipe.json")
+func loadRecipe(path string){
+	recipeJson, err := os.Open(path)
 
 	if err != nil{
 		fmt.Println(err)
@@ -37,12 +37,11 @@ func loadRecipe(){
 
 
 
-func selectRecipe(){
+func selectRecipe(chosenRecipeList Recipes, path string) Recipes{
 
 	var choice int
-	var chosenRecipeList Recipes
 	var selectedRecipe Recipe
-	recipeJson, err := os.Open("recipe.json")
+	recipeJson, err := os.Open(path)
 
 	if err != nil{
 		fmt.Println(err)
@@ -52,7 +51,7 @@ func selectRecipe(){
 	byteValue, err := io.ReadAll(recipeJson)
 	if err != nil{
 		fmt.Println(err)
-		return 
+		return chosenRecipeList
 	}
 
 	var recipes Recipes
@@ -66,30 +65,32 @@ func selectRecipe(){
 	fmt.Scanln(&choice)
 	if choice > len(recipes.Recipes){
 		fmt.Println("invalid choice")
-		return
+		return chosenRecipeList
 	}
 
 	selectedRecipe = recipes.Recipes[choice-1]
 	chosenRecipeList.Recipes = append(chosenRecipeList.Recipes, selectedRecipe)
 	fmt.Printf("%v added to list\n", selectedRecipe.Name)
 	
-	reprompUser(selectedRecipe)
+	reprompUser(chosenRecipeList)
 
 	
 	for _, recipe := range chosenRecipeList.Recipes{
 		fmt.Println(recipe.Name)
 	}
+	return chosenRecipeList
 }
 
 
-func reprompUser(r Recipe){
+func reprompUser(r Recipes){
 	var reprompt int
+	path := "recipe.json"
 
 	fmt.Println("Would you like to add more to your list? 1: yes. 2: no")
 	fmt.Scanln(&reprompt)
 	switch reprompt {
 	case 1:
-		selectRecipe()
+		selectRecipe(r, path)
 	case 2:
 		if fileExists("chosen_recipes.json", r){
 			writeListToFile(r)
@@ -103,7 +104,7 @@ func reprompUser(r Recipe){
 }
 
 
-func writeListToFile(r Recipe){
+func writeListToFile(r Recipes){
 	file, err := os.OpenFile("chosen_recipes.json", os.O_WRONLY|os.O_APPEND, 0666)
 	if err != nil{
 		fmt.Println(err)
@@ -117,9 +118,17 @@ func writeListToFile(r Recipe){
 	if err != nil{
 		fmt.Println(err)
 	}
+
+	DataByItem := make(map[string]Recipe)
+
+	for _, recipe := range recipe.Recipes{
+		
+	}// WIP
+
+
 }
 
-func createListtoFile(list Recipe){
+func createListtoFile(list Recipes){
 	file, err := os.Create("chosen_recipes.json")
 
 	if err != nil{
@@ -138,7 +147,7 @@ func createListtoFile(list Recipe){
 	}
 }
 
-func fileExists(path string, list Recipe) bool{
+func fileExists(path string, list Recipes) bool{
 	_, err := os.Stat(path)
 	if err == nil {
 		return true
@@ -148,6 +157,51 @@ func fileExists(path string, list Recipe) bool{
 	
 }
 
+
+func removeRecipeFromList(path string){
+	_,  err := os.Stat(path)
+	if err != nil{
+		fmt.Println("No list")
+	}
+	chosenRecipes, err := os.Open(path)
+	if err != nil{
+		fmt.Println(err)
+	}
+	defer chosenRecipes.Close()
+
+	byteValue, err := io.ReadAll(chosenRecipes)
+	if err != nil{
+		fmt.Println(err)
+		return
+	}
+
+	var recipes Recipes
+
+	err = json.Unmarshal(byteValue, &recipes)
+	if err != nil{
+		fmt.Println(err)
+		return
+	}
+
+	recipesByName := make(map[string]Recipe)
+
+	for _, recipe := range recipes.Recipes{
+		recipesByName[recipe.Name] = recipe
+	}
+
+
+	var data map[string]any
+
+	err = json.Unmarshal(byteValue, &data)
+	if err != nil{
+		fmt.Println(err)
+	}
+
+	pathToChosenList := "chosen_recipes.json"
+
+	loadRecipe(pathToChosenList)
+
+}
 
 
 type Recipes struct{

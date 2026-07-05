@@ -1,231 +1,221 @@
 {
-	"name": "White Cheddar Crunch Burgers",
-	"ingredients": [
+	"recipes": [
 		{
-			"name": "potatoes",
-			"amount": 12,
-			"unit": "oz",
-			"replenishable": true
+			"name": "White Cheddar Crunch Burgers",
+			"ingredients": [
+				{
+					"name": "potatoes",
+					"amount": 12,
+					"unit": "oz",
+					"replenishable": true
+				},
+				{
+					"name": "brioche buns",
+					"amount": 2,
+					"unit": "count",
+					"replenishable": true
+				},
+				{
+					"name": "white cheddar cheese",
+					"amount": 0.5,
+					"unit": "cup",
+					"replenishable": true
+				},
+				{
+					"name": "crispy fried onions",
+					"amount": 1,
+					"unit": "oz",
+					"replenishable": true
+				},
+				{
+					"name": "onion",
+					"amount": 1,
+					"unit": "count",
+					"replenishable": true
+				},
+				{
+					"name": "ground beef",
+					"amount": 10,
+					"unit": "oz",
+					"replenishable": true
+				},
+				{
+					"name": "salt",
+					"amount": null,
+					"unit": null,
+					"replenishable": false
+				},
+				{
+					"name": "pepper",
+					"amount": null,
+					"unit": null,
+					"replenishable": false
+				},
+				{
+					"name": "cooking oil",
+					"amount": null,
+					"unit": null,
+					"replenishable": false
+				},
+				{
+					"name": "mustard",
+					"amount": null,
+					"unit": null,
+					"replenishable": false
+				}
+			]
 		},
 		{
-			"name": "brioche buns",
-			"amount": 2,
-			"unit": "count",
-			"replenishable": true
-		},
-		{
-			"name": "white cheddar cheese",
-			"amount": 0.5,
-			"unit": "cup",
-			"replenishable": true
-		},
-		{
-			"name": "crispy fried onions",
-			"amount": 1,
-			"unit": "oz",
-			"replenishable": true
-		},
-		{
-			"name": "onion",
-			"amount": 1,
-			"unit": "count",
-			"replenishable": true
-		},
-		{
-			"name": "ground beef",
-			"amount": 10,
-			"unit": "oz",
-			"replenishable": true
-		},
-		{
-			"name": "salt",
-			"amount": null,
-			"unit": null,
-			"replenishable": false
-		},
-		{
-			"name": "pepper",
-			"amount": null,
-			"unit": null,
-			"replenishable": false
-		},
-		{
-			"name": "cooking oil",
-			"amount": null,
-			"unit": null,
-			"replenishable": false
-		},
-		{
-			"name": "mustard",
-			"amount": null,
-			"unit": null,
-			"replenishable": false
+			"name": "Spicy Italian Sausage Gemelli",
+			"ingredients": [
+				{
+					"name": "bell pepper",
+					"amount": 2,
+					"unit": "count",
+					"replenishable": true
+				},
+				{
+					"name": "chili pepper",
+					"amount": 1,
+					"unit": "count",
+					"replenishable": true
+				},
+				{
+					"name": "Italian pork sausage",
+					"amount": 18,
+					"unit": "oz",
+					"replenishable": true
+				},
+				{
+					"name": "garlic",
+					"amount": 4,
+					"unit": "clove",
+					"replenishable": true
+				},
+				{
+					"name": "gemelli pasta",
+					"amount": 12,
+					"unit": "oz",
+					"replenishable": true
+				},
+				{
+					"name": "tomato paste",
+					"amount": 6,
+					"unit": "tbsp",
+					"replenishable": true
+				},
+				{
+					"name": "sour cream",
+					"amount": 4,
+					"unit": "tbsp",
+					"replenishable": true
+				},
+				{
+					"name": "Parmesan cheese",
+					"amount": 0.5,
+					"unit": "cup",
+					"replenishable": true
+				},
+				{
+					"name": "vegetable oil",
+					"amount": 6,
+					"unit": "tsp",
+					"replenishable": false
+				},
+				{
+					"name": "olive oil",
+					"amount": 2,
+					"unit": "tsp",
+					"replenishable": false
+				},
+				{
+					"name": "butter",
+					"amount": 4,
+					"unit": "tbs",
+					"replenishable": false
+				},
+				{
+					"name": "salt",
+					"amount": null,
+					"unit": null,
+					"replenishable": false
+				},
+				{
+					"name": "pepper",
+					"amount": null,
+					"unit": null,
+					"replenishable": false
+				}
+			]
 		}
 	]
 }
 {
-	"name": "Spicy Italian Sausage Gemelli",
-	"ingredients": [
+	"recipes": [
 		{
-			"name": "bell pepper",
-			"amount": 2,
-			"unit": "count",
-			"replenishable": true
-		},
-		{
-			"name": "chili pepper",
-			"amount": 1,
-			"unit": "count",
-			"replenishable": true
-		},
-		{
-			"name": "Italian pork sausage",
-			"amount": 18,
-			"unit": "oz",
-			"replenishable": true
-		},
-		{
-			"name": "garlic",
-			"amount": 4,
-			"unit": "clove",
-			"replenishable": true
-		},
-		{
-			"name": "gemelli pasta",
-			"amount": 12,
-			"unit": "oz",
-			"replenishable": true
-		},
-		{
-			"name": "tomato paste",
-			"amount": 6,
-			"unit": "tbsp",
-			"replenishable": true
-		},
-		{
-			"name": "sour cream",
-			"amount": 4,
-			"unit": "tbsp",
-			"replenishable": true
-		},
-		{
-			"name": "Parmesan cheese",
-			"amount": 0.5,
-			"unit": "cup",
-			"replenishable": true
-		},
-		{
-			"name": "vegetable oil",
-			"amount": 6,
-			"unit": "tsp",
-			"replenishable": false
-		},
-		{
-			"name": "olive oil",
-			"amount": 2,
-			"unit": "tsp",
-			"replenishable": false
-		},
-		{
-			"name": "butter",
-			"amount": 4,
-			"unit": "tbs",
-			"replenishable": false
-		},
-		{
-			"name": "salt",
-			"amount": null,
-			"unit": null,
-			"replenishable": false
-		},
-		{
-			"name": "pepper",
-			"amount": null,
-			"unit": null,
-			"replenishable": false
-		}
-	]
-}
-{
-	"name": "Spicy Italian Sausage Gemelli",
-	"ingredients": [
-		{
-			"name": "bell pepper",
-			"amount": 2,
-			"unit": "count",
-			"replenishable": true
-		},
-		{
-			"name": "chili pepper",
-			"amount": 1,
-			"unit": "count",
-			"replenishable": true
-		},
-		{
-			"name": "Italian pork sausage",
-			"amount": 18,
-			"unit": "oz",
-			"replenishable": true
-		},
-		{
-			"name": "garlic",
-			"amount": 4,
-			"unit": "clove",
-			"replenishable": true
-		},
-		{
-			"name": "gemelli pasta",
-			"amount": 12,
-			"unit": "oz",
-			"replenishable": true
-		},
-		{
-			"name": "tomato paste",
-			"amount": 6,
-			"unit": "tbsp",
-			"replenishable": true
-		},
-		{
-			"name": "sour cream",
-			"amount": 4,
-			"unit": "tbsp",
-			"replenishable": true
-		},
-		{
-			"name": "Parmesan cheese",
-			"amount": 0.5,
-			"unit": "cup",
-			"replenishable": true
-		},
-		{
-			"name": "vegetable oil",
-			"amount": 6,
-			"unit": "tsp",
-			"replenishable": false
-		},
-		{
-			"name": "olive oil",
-			"amount": 2,
-			"unit": "tsp",
-			"replenishable": false
-		},
-		{
-			"name": "butter",
-			"amount": 4,
-			"unit": "tbs",
-			"replenishable": false
-		},
-		{
-			"name": "salt",
-			"amount": null,
-			"unit": null,
-			"replenishable": false
-		},
-		{
-			"name": "pepper",
-			"amount": null,
-			"unit": null,
-			"replenishable": false
+			"name": "White Cheddar Crunch Burgers",
+			"ingredients": [
+				{
+					"name": "potatoes",
+					"amount": 12,
+					"unit": "oz",
+					"replenishable": true
+				},
+				{
+					"name": "brioche buns",
+					"amount": 2,
+					"unit": "count",
+					"replenishable": true
+				},
+				{
+					"name": "white cheddar cheese",
+					"amount": 0.5,
+					"unit": "cup",
+					"replenishable": true
+				},
+				{
+					"name": "crispy fried onions",
+					"amount": 1,
+					"unit": "oz",
+					"replenishable": true
+				},
+				{
+					"name": "onion",
+					"amount": 1,
+					"unit": "count",
+					"replenishable": true
+				},
+				{
+					"name": "ground beef",
+					"amount": 10,
+					"unit": "oz",
+					"replenishable": true
+				},
+				{
+					"name": "salt",
+					"amount": null,
+					"unit": null,
+					"replenishable": false
+				},
+				{
+					"name": "pepper",
+					"amount": null,
+					"unit": null,
+					"replenishable": false
+				},
+				{
+					"name": "cooking oil",
+					"amount": null,
+					"unit": null,
+					"replenishable": false
+				},
+				{
+					"name": "mustard",
+					"amount": null,
+					"unit": null,
+					"replenishable": false
+				}
+			]
 		}
 	]
 }
